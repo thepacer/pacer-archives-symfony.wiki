@@ -19,6 +19,5 @@
 
 ### Data Import
 
-1. `bin/console app:import-archive-org-data` to update  data from Archive.org for `thepacer` collection.
- - Run with ` --create-volumes` for initial import.
-1. `bin/console app:import-contentdm-links` to update links to UT Martin's ContentDM server.
+1. `bin/console app:import-archive-org-data` to update  data from Archive.org for `thepacer` collection; Run with ` --create-volumes` for initial import.
+1. `bin/console app:import-contentdm-links` to update links to UT Martin's ContentDM server
