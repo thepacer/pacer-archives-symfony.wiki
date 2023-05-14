@@ -3,8 +3,7 @@
 ### Requirements
 
 - [Composer](https://getcomposer.org/) 1.10+
-- [NodeJS](https://nodejs.org/en/) 10.0+
-- [Capistrano](https://capistranorb.com/) (optional, for deployment)
+- [NodeJS](https://nodejs.org/en/) 14.0+
 
 ### Application Set Up
 
